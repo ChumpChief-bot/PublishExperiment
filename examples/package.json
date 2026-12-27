@@ -4,11 +4,11 @@
     "description": "Examples for demonstrating packages in the monorepo",
     "scripts": {
         "build": "tsc",
-        "clean": "rm -rf built && rm -rf webpacked",
-        "lint": "eslint src",
+        "clean": "rm -rf built webpacked",
+        "lint": "eslint",
         "test": "NODE_OPTIONS=--experimental-vm-modules jest --passWithNoTests built/.*.test.js",
         "webpack": "webpack",
-        "start": "webpack-dev-server"
+        "start": "webpack serve"
     },
     "keywords": [],
     "author": "Matt Rakow",
@@ -17,24 +17,22 @@
     "dependencies": {
         "@chumpchief/package1": "workspace:*",
         "@chumpchief/package2": "workspace:*",
-        "react": "^18.3.1",
-        "react-dom": "^18.3.1"
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
     },
     "devDependencies": {
-        "@jest/globals": "^29.7.0",
-        "@types/react": "^18.3.1",
-        "@types/react-dom": "^18.3.0",
-        "@typescript-eslint/eslint-plugin": "^7.7.1",
-        "@typescript-eslint/parser": "^7.7.1",
-        "eslint": "^8.57.0",
+        "@jest/globals": "^30.5.2",
+        "@types/react": "^19.3.4",
+        "@types/react-dom": "^19.3.0",
+        "eslint": "^10.17.0",
         "eslint-config-shared": "workspace:*",
-        "html-webpack-plugin": "^5.6.0",
-        "jest": "^29.7.0",
-        "ts-loader": "^9.5.1",
+        "html-webpack-plugin": "^5.6.8",
+        "jest": "^30.5.2",
+        "ts-loader": "^10.0.0",
         "tsconfig-shared": "workspace:*",
-        "typescript": "^5.4.5",
-        "webpack": "^5.91.0",
-        "webpack-cli": "^5.1.4",
-        "webpack-dev-server": "^5.0.4"
+        "typescript": "^7.1.2",
+        "webpack": "^5.114.2",
+        "webpack-cli": "^7.3.3",
+        "webpack-dev-server": "^6.4.1"
     }
 }
